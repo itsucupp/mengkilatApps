@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="@color/white">
+
+    <!-- Kontainer Konten (Agar terpusat secara vertikal) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Gambar Illustrasi atau Logo -->
+        <ImageView
+            android:id="@+id/imgAuth"
+            android:layout_width="260dp"
+            android:layout_height="260dp"
+            android:src="@drawable/welcome"
+            android:scaleType="centerInside"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- Judul Selamat Datang -->
+        <TextView
+            android:id="@+id/tvTitleAuth"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mulai Kilaukan\nMobilmu Sekarang"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#1A237E"
+            android:textAlignment="center"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Deskripsi Singkat -->
+        <TextView
+            android:id="@+id/tvDescAuth"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Masuk untuk memesan layanan atau daftar untuk menikmati fitur lengkap MengKilat."
+            android:textSize="15sp"
+            android:textColor="#616161"
+            android:textAlignment="center"
+            android:layout_marginBottom="48dp"
+            android:paddingHorizontal="20dp" />
+
+        <!-- Tombol Login (Solid) -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Login"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            app:backgroundTint="#1A4384"
+            app:cornerRadius="16dp"
+            app:elevation="4dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Tombol Buat Akun (Outlined) -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnRegister"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Buat Akun Baru"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#1A4384"
+            app:strokeColor="#1A4384"
+            app:strokeWidth="2dp"
+            app:cornerRadius="16dp"/>
+
+    </LinearLayout>
+
+    <!-- Footer Copyright (Opsional agar terlihat profesional) -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="© 2026 MengKilat Car Wash"
+        android:textSize="12sp"
+        android:textColor="#BDBDBD"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="8dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
